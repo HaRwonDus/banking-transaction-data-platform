@@ -1,0 +1,5 @@
+bank_txn_id,date,amount,currency,counterparty,description
+B001,2026-04-01,15000,KZT,Kaspi Bank,Payment from client A
+B002,2026-04-02,25000,KZT,Halyk Bank,Invoice payment Alpha LLP
+B003,2026-04-03,10000,KZT,Jusan Bank,Service fee
+

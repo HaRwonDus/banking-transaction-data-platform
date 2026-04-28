@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pandas
+numpy
+python-multipart
+rapidfuzz
+scikit-learn
+streamlit
+python-dateutil
+pydantic
+pytest
+openpyxl
+
