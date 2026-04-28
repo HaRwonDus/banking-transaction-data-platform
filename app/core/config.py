@@ -8,7 +8,7 @@ class Settings(BaseModel):
     raw_data_dir: Path = project_root / "data" / "raw"
     processed_data_dir: Path = project_root / "data" / "processed"
     samples_data_dir: Path = project_root / "data" / "samples"
+    reports_data_dir: Path = project_root / "data" / "processed" / "reports"
 
 
 settings = Settings()
-

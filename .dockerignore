@@ -1,0 +1,8 @@
+.git
+.idea
+.pytest_cache
+__pycache__
+.venv
+htmlcov
+data/raw
+data/processed

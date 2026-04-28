@@ -2,4 +2,12 @@ bank_txn_id,date,amount,currency,counterparty,description
 B001,2026-04-01,15000,KZT,Kaspi Bank,Payment from client A
 B002,2026-04-02,25000,KZT,Halyk Bank,Invoice payment Alpha LLP
 B003,2026-04-03,10000,KZT,Jusan Bank,Service fee
-
+B004,2026-04-04,42000,KZT,ForteBank,Payroll transfer April
+B005,2026-04-05,8750,KZT,KaspiBank,Refund order 1005
+B006,2026-04-06,150000,KZT,BCC,Equipment purchase Delta
+B007,2026-04-07,12500,KZT,Halyk Bank,Office rent utility
+B008,2026-04-08,19999,KZT,Freedom Bank,Loan repayment batch 1
+B009,2026-04-09,3000,KZT,Jusan,Monthly maintenance fee
+B010,2026-04-10,54000,KZT,Kaspi Bank,Payment from client B
+B011,2026-04-11,7600,KZT,CenterCredit,Chargeback omega
+B012,2026-04-12,68000,KZT,HalykBank,Invoice payment Beta LLC

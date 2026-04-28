@@ -2,4 +2,12 @@ ledger_txn_id,date,amount,currency,counterparty,description
 L001,2026-04-01,15000,KZT,KaspiBank,Client A payment
 L002,2026-04-03,25000,KZT,Alpha LLP,Invoice Alpha payment
 L003,2026-04-04,12000,KZT,Jusan,Service commission
-
+L004,2026-04-04,42000,KZT,Forte Bank,April payroll transfer
+L005,2026-04-06,8750,KZT,Kaspi Bank,Order 1005 refund
+L006,2026-04-06,150000,KZT,Bank CenterCredit,Equipment purchase Delta LLP
+L007,2026-04-09,12500,KZT,HalykBank,Office utility rent
+L008,2026-04-08,19999,KZT,Freedom Finance Bank,Loan repayment batch one
+L009,2026-04-10,3000,KZT,Jusan Bank,Monthly service fee
+L010,2026-04-10,54000,KZT,KaspiBank,Client B payment
+L011,2026-04-13,68000,KZT,Beta LLC,Invoice Beta payment
+L012,2026-04-15,22000,KZT,Altyn Bank,Unexpected transfer
