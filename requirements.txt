@@ -11,3 +11,5 @@ pydantic
 pytest
 openpyxl
 reportlab
+openai
+wandb

@@ -20,6 +20,8 @@ dependencies = [
     "pydantic",
     "openpyxl",
     "reportlab",
+    "openai",
+    "wandb",
 ]
 
 [tool.poetry]
@@ -27,6 +29,13 @@ package-mode = false
 
 [tool.poetry.group.dev.dependencies]
 pytest = "*"
+
+[tool.poetry.group.local_train.dependencies]
+torch = "*"
+transformers = "*"
+peft = "*"
+accelerate = "*"
+safetensors = "*"
 
 [tool.pytest.ini_options]
 pythonpath = ["."]
